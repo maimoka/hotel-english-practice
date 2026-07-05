@@ -1,0 +1,176 @@
+﻿ID,場面,お客様,あなた,日本語,タグ,優先
+1,チェックイン,I’d like to check in.,May I see your passport?,パスポートを拝見してもよろしいですか？,チェックイン,★★★★★
+2,チェックイン,"Check-in, please.",May I see your passport?,パスポートを拝見してもよろしいですか？,チェックイン,★★★★★
+3,チェックイン,I have a reservation.,May I see your passport?,パスポートを拝見してもよろしいですか？,チェックイン,★★★★★
+4,チェックイン,Here is my passport.,Thank you. I'll scan your passport.,ありがとうございます。パスポートをスキャンいたします。,チェックイン,★★★★★
+5,チェックイン,"Sure, here you go.",Thank you. I'll scan your passport.,ありがとうございます。パスポートをスキャンいたします。,チェックイン,★★★★★
+6,チェックイン,Is my name correct?,Could you check your name?,お名前をご確認いただけますか？,チェックイン,★★★★
+7,チェックイン,Can you check my reservation?,Could you check your name?,お名前をご確認いただけますか？,チェックイン,★★★★
+8,チェックイン,I have a reservation.,Let me confirm your reservation.,ご予約を確認いたします。,チェックイン,★★★★★
+9,チェックイン,I’d like to check in.,Let me confirm your reservation.,ご予約を確認いたします。,チェックイン,★★★★★
+10,予約確認,Can you confirm my reservation?,"You have a superior double room for three nights, for two guests. Is that correct?",スーペリアダブルルームを3泊、2名様でご予約いただいております。お間違いないでしょうか？,チェックイン,★★★★
+11,予約確認,Is everything correct?,"You have a superior double room for three nights, for two guests. Is that correct?",スーペリアダブルルームを3泊、2名様でご予約いただいております。お間違いないでしょうか？,チェックイン,★★★★
+12,予約確認,What room did I book?,"You have a superior double room for three nights, for two guests. Is that correct?",スーペリアダブルルームを3泊、2名様でご予約いただいております。お間違いないでしょうか？,チェックイン,★★★★
+13,チェックイン,Do I need to sign anything?,Could you sign here?,こちらにご署名をお願いいたします。,チェックイン,★★★★★
+14,チェックイン,Where should I sign?,Could you sign here?,こちらにご署名をお願いいたします。,チェックイン,★★★★★
+15,支払い,Do I need to pay anything else?,"There is an accommodation tax of 1,200 yen.","宿泊税が1,200円かかります。",支払い,★★★★
+16,支払い,Is there any extra charge?,"There is an accommodation tax of 1,200 yen.","宿泊税が1,200円かかります。",支払い,★★★★
+17,支払い,What is this charge?,"There is an accommodation tax of 1,200 yen.","宿泊税が1,200円かかります。",支払い,★★★★
+18,支払い,Can I pay now?,How would you like to pay?,お支払い方法はいかがなさいますか？,支払い,★★★★★
+19,支払い,How can I pay?,How would you like to pay?,お支払い方法はいかがなさいますか？,支払い,★★★★★
+20,支払い,Do you take cards?,How would you like to pay?,お支払い方法はいかがなさいますか？,支払い,★★★★★
+21,支払い,What payment methods do you accept?,"Cash, card, or QR code.",現金、カード、QRコード決済がご利用いただけます。,支払い,★★★★★
+22,支払い,Can I pay by QR code?,"Cash, card, or QR code.",現金、カード、QRコード決済がご利用いただけます。,支払い,★★★★★
+23,チェックイン,What time is check-in?,Check-in is from 3 p.m.,チェックインは午後3時からです。,チェックイン,★★★★★
+24,チェックイン,Can I check in now?,Check-in is from 3 p.m.,チェックインは午後3時からです。,チェックイン,★★★★★
+25,チェックイン,Is early check-in available?,Check-in is from 3 p.m.,チェックインは午後3時からです。,チェックイン,★★★★★
+26,荷物預かり,Can you keep my luggage?,We can keep your luggage until check-in.,チェックインまでお荷物をお預かりできます。,荷物,★★★★★
+27,荷物預かり,Can I leave my bags here until check-in?,We can keep your luggage until check-in.,チェックインまでお荷物をお預かりできます。,荷物,★★★★★
+28,荷物預かり,My room is not ready yet. Can I leave my luggage?,We can keep your luggage until check-in.,チェックインまでお荷物をお預かりできます。,荷物,★★★★★
+29,荷物預かり,Do I need a ticket for my luggage?,This is your luggage ticket.,こちらがお荷物のお預かり券です。,荷物,★★★★
+30,荷物預かり,How do I pick up my luggage later?,This is your luggage ticket.,こちらがお荷物のお預かり券です。,荷物,★★★★
+31,荷物預かり,What should I show when I come back?,Please show this when you come back.,お戻りの際にこちらをご提示ください。,荷物,★★★★
+32,荷物預かり,How can I get my luggage back?,Please show this when you come back.,お戻りの際にこちらをご提示ください。,荷物,★★★★
+33,接客基本,"Okay, I’ll come back later.",See you later.,また後ほどお会いしましょう。,接客基本,★★
+34,接客基本,See you later.,See you later.,また後ほどお会いしましょう。,接客基本,★★
+35,接客基本,Thank you. I’m going out now.,Have a nice day.,良い一日をお過ごしください。,接客基本,★★★★
+36,接客基本,Thanks for your help.,Have a nice day.,良い一日をお過ごしください。,接客基本,★★★★
+37,接客基本,We’re going sightseeing now.,Have a good time!,楽しい時間をお過ごしください。,接客基本,★★★
+38,接客基本,We’re going to enjoy Osaka today.,Have a good time!,楽しい時間をお過ごしください。,接客基本,★★★
+39,チェックアウト,What time is check-out?,Check-out is at 11 o'clock.,チェックアウトは11時です。,チェックアウト,★★★★★
+40,チェックアウト,When do we need to check out?,Check-out is at 11 o'clock.,チェックアウトは11時です。,チェックアウト,★★★★★
+41,チェックアウト,Where should I return the key?,Please return the key here.,鍵はこちらへご返却ください。,チェックアウト,★★★★★
+42,チェックアウト,Do I leave the key here?,Please return the key here.,鍵はこちらへご返却ください。,チェックアウト,★★★★★
+43,荷物預かり,Can you keep my luggage after check-out?,We can keep your luggage after check-out until 10 p.m.,チェックアウト後も午後10時までお荷物をお預かりできます。,荷物,★★★★
+44,荷物預かり,Can I leave my luggage here until tonight?,We can keep your luggage after check-out until 10 p.m.,チェックアウト後も午後10時までお荷物をお預かりできます。,荷物,★★★★
+45,館内案内,Can I come back late at night?,"The entrance is locked at night, from 11 p.m. to 8 a.m.",入口は夜11時から朝8時まで施錠されます。,館内案内,★★★★★
+46,館内案内,Is the entrance open at night?,"The entrance is locked at night, from 11 p.m. to 8 a.m.",入口は夜11時から朝8時まで施錠されます。,館内案内,★★★★★
+47,館内案内,How do I get in at night?,Please tap your key to enter.,入館の際は鍵をタッチしてください。,館内案内,★★★★★
+48,館内案内,What should I do if the entrance is locked?,Please tap your key to enter.,入館の際は鍵をタッチしてください。,館内案内,★★★★★
+49,館内案内,Can I smoke in the room?,No smoking in the room.,客室内は禁煙です。,館内案内,★★★★★
+50,館内案内,Is smoking allowed in the room?,No smoking in the room.,客室内は禁煙です。,館内案内,★★★★★
+51,トラブル,What happens if someone smokes in the room?,"If you smoke or damage the room, you will be charged.",喫煙や客室の破損があった場合は追加料金を請求いたします。,トラブル,★★★
+52,トラブル,What if something in the room is damaged?,"If you smoke or damage the room, you will be charged.",喫煙や客室の破損があった場合は追加料金を請求いたします。,トラブル,★★★
+53,支払い,Is the accommodation tax included?,Accommodation tax is not included in the room rate.,宿泊税は宿泊料金に含まれておりません。,支払い,★★★★
+54,支払い,Is this tax included in the room rate?,Accommodation tax is not included in the room rate.,宿泊税は宿泊料金に含まれておりません。,支払い,★★★★
+55,電話対応,Hello?,"Front desk, how can I help you?",フロントです。ご用件をお伺いいたします。,電話対応,★★★★
+56,電話対応,"Hi, front desk?","Front desk, how can I help you?",フロントです。ご用件をお伺いいたします。,電話対応,★★★★
+57,電話対応,Can you explain that in English?,"I'm sorry, I don't speak English well.",申し訳ございません。英語があまり得意ではありません。,接客基本,★★★
+58,電話対応,Can you speak English?,"I'm sorry, I don't speak English well.",申し訳ございません。英語があまり得意ではありません。,接客基本,★★★
+59,電話対応,Can someone come to my room?,I will come to your room to help you.,お手伝いにお部屋まで伺います。,館内案内,★★★
+60,電話対応,I need help in my room.,I will come to your room to help you.,お手伝いにお部屋まで伺います。,館内案内,★★★
+61,清掃,Is there room cleaning every day?,Cleaning is every other day.,客室清掃は1日おきです。,清掃,★★★★
+62,清掃,How often do you clean the room?,Cleaning is every other day.,客室清掃は1日おきです。,清掃,★★★★
+63,清掃,Are towels changed every day?,Towels are changed every day.,タオルは毎日交換いたします。,清掃,★★★★
+64,清掃,Can I get fresh towels?,Towels are changed every day.,タオルは毎日交換いたします。,清掃,★★★★
+65,トラブル,What if I lose my key?,"If you lose the key, it's 2,000 yen.","鍵を紛失された場合は2,000円頂戴いたします。",トラブル,★★★
+66,トラブル,I lost my key. What should I do?,"If you lose the key, it's 2,000 yen.","鍵を紛失された場合は2,000円頂戴いたします。",トラブル,★★★
+67,接客基本,I’ve been waiting.,Thank you for waiting.,お待ちいただきありがとうございます。,接客基本,★★★★★
+68,接客基本,Is my room ready yet?,Thank you for waiting.,お待ちいただきありがとうございます。,接客基本,★★★★★
+69,清掃,Why can’t I enter my room yet?,The room is being cleaned now.,現在お部屋を清掃しております。,清掃,★★★★
+70,清掃,Is my room ready?,The room is being cleaned now.,現在お部屋を清掃しております。,清掃,★★★★
+71,清掃,Is the room ready now?,We're doing the final check now.,現在最終確認をしております。,清掃,★★★
+72,清掃,How much longer will it take?,We're doing the final check now.,現在最終確認をしております。,清掃,★★★
+73,接客基本,Can I wait here?,Would you like to wait here?,こちらでお待ちになりますか？,接客基本,★★★★
+74,接客基本,Where can I wait?,Would you like to wait here?,こちらでお待ちになりますか？,接客基本,★★★★
+75,チェックイン,Is my room ready?,Your room is ready.,お部屋の準備が整いました。,チェックイン,★★★★★
+76,チェックイン,Can I go to my room now?,Your room is ready.,お部屋の準備が整いました。,チェックイン,★★★★★
+77,客室案内,Where should I go now?,Please go to your room.,お部屋へどうぞ。,館内案内,★★★★
+78,客室案内,Can I go to my room?,Please go to your room.,お部屋へどうぞ。,館内案内,★★★★
+79,接客基本,Thank you for the room.,Please enjoy your room.,お部屋でごゆっくりお過ごしください。,接客基本,★★
+80,接客基本,Thanks. We’ll go to the room now.,Please enjoy your room.,お部屋でごゆっくりお過ごしください。,接客基本,★★
+81,接客基本,Thank you.,Please enjoy your stay.,どうぞごゆっくりお過ごしください。,接客基本,★★★★★
+82,接客基本,Everything is okay. Thank you.,Please enjoy your stay.,どうぞごゆっくりお過ごしください。,接客基本,★★★★★
+83,接客基本,Can I take a little more time?,Take your time.,ごゆっくりどうぞ。,接客基本,★★★
+84,接客基本,I’m still getting ready.,Take your time.,ごゆっくりどうぞ。,接客基本,★★★
+85,ランドリー,How do I use the washing machine?,Put your clothes in and insert 400 yen to start the washing cycle.,衣類を入れて400円を投入すると洗濯が始まります。,ランドリー,★★★★
+86,ランドリー,How much is the washing machine?,Put your clothes in and insert 400 yen to start the washing cycle.,衣類を入れて400円を投入すると洗濯が始まります。,ランドリー,★★★★
+87,ランドリー,Do I need detergent?,Detergent is included.,洗剤は含まれています。,ランドリー,★★★★★
+88,ランドリー,Is detergent included?,Detergent is included.,洗剤は含まれています。,ランドリー,★★★★★
+89,ランドリー,Should I put detergent in?,Detergent is already included.,洗剤はすでに入っています。,ランドリー,★★★★
+90,ランドリー,Where is the detergent?,Detergent is already included.,洗剤はすでに入っています。,ランドリー,★★★★
+91,ランドリー,How long does it take?,It takes about 45 minutes.,約45分かかります。,ランドリー,★★★★★
+92,ランドリー,How many minutes is the wash?,It takes about 45 minutes.,約45分かかります。,ランドリー,★★★★★
+93,ランドリー,How long is the washing cycle?,The washing cycle takes about 45 minutes.,洗濯コースは約45分です。,ランドリー,★★★
+94,ランドリー,When will the washing finish?,The washing cycle takes about 45 minutes.,洗濯コースは約45分です。,ランドリー,★★★
+95,ランドリー,Why can’t I open the door?,The door will lock during the spin cycle.,脱水中はドアがロックされます。,ランドリー,★★★★
+96,ランドリー,Will the door lock?,The door will lock during the spin cycle.,脱水中はドアがロックされます。,ランドリー,★★★★
+97,ランドリー,How much is the dryer?,"The dryer is 100 yen for 30 minutes, but one cycle may not dry your clothes completely.",乾燥機は30分100円ですが、1回では完全に乾かない場合があります。,ランドリー,★★★★★
+98,ランドリー,Will one dryer cycle be enough?,"The dryer is 100 yen for 30 minutes, but one cycle may not dry your clothes completely.",乾燥機は30分100円ですが、1回では完全に乾かない場合があります。,ランドリー,★★★★★
+99,ランドリー,How many times should I dry it?,I recommend running it two or three times.,2〜3回ご利用されることをおすすめします。,ランドリー,★★★★
+100,ランドリー,Do I need to run the dryer again?,I recommend running it two or three times.,2〜3回ご利用されることをおすすめします。,ランドリー,★★★★
+101,ランドリー,Will it dry in one cycle?,You may need to use it two or three times.,2〜3回ご利用いただく必要があるかもしれません。,ランドリー,★★★
+102,ランドリー,Do I need to use it more than once?,You may need to use it two or three times.,2〜3回ご利用いただく必要があるかもしれません。,ランドリー,★★★
+103,ランドリー,How should I use this machine?,Please use this as a reference.,こちらを参考になさってください。,ランドリー,★★★
+104,ランドリー,Is there an instruction sheet?,Please use this as a reference.,こちらを参考になさってください。,ランドリー,★★★
+105,ランドリー,Can I check this instruction?,Please refer to this.,こちらをご参照ください。,ランドリー,★★★
+106,ランドリー,Where can I find the instructions?,Please refer to this.,こちらをご参照ください。,ランドリー,★★★
+107,道案内,How do I get there?,Go straight.,まっすぐ進んでください。,道案内,★★★★★
+108,道案内,Which way should I go?,Go straight.,まっすぐ進んでください。,道案内,★★★★★
+109,道案内,Should I turn anywhere?,Go straight ahead.,そのまままっすぐお進みください。,道案内,★★★★
+110,道案内,Do I go straight?,Go straight ahead.,そのまままっすぐお進みください。,道案内,★★★★
+111,道案内,Where should I turn right?,Turn right between the tobacco shop and the café.,煙草屋と喫茶店の間を右に曲がってください。,道案内,★★★
+112,道案内,How do I get to the restroom?,Turn right between the tobacco shop and the café.,煙草屋と喫茶店の間を右に曲がってください。,道案内,★★★
+113,道案内,Where is the restroom?,The restroom is immediately on your left.,お手洗いはすぐ左手です。,道案内,★★★★
+114,道案内,Is there a restroom nearby?,The restroom is immediately on your left.,お手洗いはすぐ左手です。,道案内,★★★★
+115,道案内,Will I see the restroom?,You'll see the restroom on your left.,左手にお手洗いが見えます。,道案内,★★★
+116,道案内,Where exactly is it?,You'll see the restroom on your left.,左手にお手洗いが見えます。,道案内,★★★
+117,接客基本,Can I take one?,Please help yourself.,ご自由にどうぞ。,接客基本,★★★★
+118,接客基本,Can I use this?,Please help yourself.,ご自由にどうぞ。,接客基本,★★★★
+119,接客基本,Can I use this?,Feel free to use it.,ご自由にお使いください。,接客基本,★★★★
+120,接客基本,Is it okay to use this?,Feel free to use it.,ご自由にお使いください。,接客基本,★★★★
+121,館内案内,Is it free?,It's free.,無料です。,館内案内,★★★★★
+122,館内案内,Do I have to pay for this?,It's free.,無料です。,館内案内,★★★★★
+123,館内案内,Is there a charge?,There is no charge.,料金はかかりません。,館内案内,★★★★
+124,館内案内,How much is it?,There is no charge.,料金はかかりません。,館内案内,★★★★
+125,接客基本,Can I use this?,Of course! Go ahead.,もちろんです。どうぞ。,接客基本,★★★★★
+126,接客基本,May I take this?,Of course! Go ahead.,もちろんです。どうぞ。,接客基本,★★★★★
+127,接客基本,May I use this?,Certainly. Please do.,かしこまりました。どうぞ。,接客基本,★★★★
+128,接客基本,Can I go ahead?,Certainly. Please do.,かしこまりました。どうぞ。,接客基本,★★★★
+129,道案内,Where is it?,It's over there.,あちらです。,道案内,★★★★★
+130,道案内,Where can I find it?,It's over there.,あちらです。,道案内,★★★★★
+131,道案内,Which way is it?,"That way, please.",あちらへどうぞ。,道案内,★★★★★
+132,道案内,Where should I go?,"That way, please.",あちらへどうぞ。,道案内,★★★★★
+133,道案内,Is it inside the hotel?,It's outside.,外にあります。,道案内,★★★★
+134,道案内,Where is the smoking area?,It's outside.,外にあります。,道案内,★★★★
+135,予約・空室,Do you have any rooms tonight?,We're fully booked.,満室です。,トラブル,★★★
+136,予約・空室,Can I book a room for tonight?,We're fully booked.,満室です。,トラブル,★★★
+137,予約・空室,Are there any vacancies?,We have no vacancies.,空室がございません。,トラブル,★★★
+138,予約・空室,Do you have a room available?,We have no vacancies.,空室がございません。,トラブル,★★★
+139,部屋移動,Do I have to change rooms?,You need to change rooms.,お部屋を移動していただく必要があります。,部屋移動,★★★
+140,部屋移動,Can I stay in this room?,You need to change rooms.,お部屋を移動していただく必要があります。,部屋移動,★★★
+141,部屋移動,Which room should I move to?,We need to move you to another room.,別のお部屋へご移動をお願いいたします。,部屋移動,★★★
+142,部屋移動,Do I need to move to another room?,We need to move you to another room.,別のお部屋へご移動をお願いいたします。,部屋移動,★★★
+143,部屋移動,Can I stay in the same room until 3 p.m.?,Please check out once and check in again at 3 p.m.,一度チェックアウトしていただき、午後3時に再度チェックインをお願いいたします。,部屋移動,★★
+144,部屋移動,What should I do between check-out and check-in?,Please check out once and check in again at 3 p.m.,一度チェックアウトしていただき、午後3時に再度チェックインをお願いいたします。,部屋移動,★★
+145,部屋移動,Do I need to change rooms?,You can stay in the same room.,同じお部屋にそのままお泊まりいただけます。,部屋移動,★★★★
+146,部屋移動,Can I stay in the same room?,You can stay in the same room.,同じお部屋にそのままお泊まりいただけます。,部屋移動,★★★★
+147,支払い・予約更新,I extended my stay. What should I do?,Please come to the front desk to renew your reservation.,ご予約の更新にフロントデスクまでお越しください。,支払い,★★★★
+148,支払い・予約更新,Do I need to come to the front desk?,Please come to the front desk to renew your reservation.,ご予約の更新にフロントデスクまでお越しください。,支払い,★★★★
+149,接客基本,Excuse me.,May I help you?,お手伝いしましょうか？,接客基本,★★★★★
+150,接客基本,Can you help me?,May I help you?,お手伝いしましょうか？,接客基本,★★★★★
+151,接客基本,"Excuse me, I need help.",Can I help you?,お手伝いできますか？,接客基本,★★★★★
+152,接客基本,Can you help me with this?,Can I help you?,お手伝いできますか？,接客基本,★★★★★
+153,接客基本,I’m not sure what to do.,Do you need any help?,手伝い必要ですか？,接客基本,★★★
+154,接客基本,I need some help.,Do you need any help?,手伝い必要ですか？,接客基本,★★★
+155,接客基本,I’m having trouble with this.,Would you like some help?,お手伝いしましょうか？（やわらかめ）,接客基本,★★★
+156,接客基本,Could you help me?,Would you like some help?,お手伝いしましょうか？（やわらかめ）,接客基本,★★★
+157,接客基本,I have a question.,Please wait a moment.,少々お待ちください。,接客基本,★★★★★
+158,接客基本,Can you check something for me?,Please wait a moment.,少々お待ちください。,接客基本,★★★★★
+159,フロント対応,I have a question about my room.,"May I have your room number, please?",お部屋番号をお願いします。,チェックイン,★★★★★
+160,フロント対応,Can you check my room?,"May I have your room number, please?",お部屋番号をお願いします。,チェックイン,★★★★★
+161,感謝・チェックアウト,Thank you so much.,You're very welcome.,どういたしまして。,感謝・チェックアウト,★★★★★
+162,感謝・チェックアウト,Thank you so much.,My pleasure.,お役に立ててうれしいです。,感謝・チェックアウト,★★★★★
+163,感謝・チェックアウト,We really enjoyed our stay.,I'm so glad to hear that.,そう言っていただけて嬉しいです。,感謝・チェックアウト,★★★★★
+164,感謝・チェックアウト,You were so kind.,That means a lot to me. Thank you.,そう言っていただけて本当に嬉しいです。ありがとうございます。,感謝・チェックアウト,★★★★★
+165,感謝・チェックアウト,Thank you. We check out tomorrow. Goodbye.,I'm so glad to hear that.,そう言っていただけて嬉しいです。,感謝・チェックアウト,★★★★★
+166,感謝・チェックアウト,Thank you. We check out tomorrow. Goodbye.,Thank you for staying with us.,ご宿泊ありがとうございました。,感謝・チェックアウト,★★★★★
+167,感謝・チェックアウト,We are leaving tomorrow.,Have a safe trip!,お気をつけて。,感謝・チェックアウト,★★★★
+168,感謝・チェックアウト,Goodbye. Thank you for everything.,We hope to see you again.,またお会いできることを願っています。,感謝・チェックアウト,★★★★
+169,感謝・チェックアウト,We had a great time here.,Did you enjoy your stay?,ご滞在はいかがでしたか？,感謝・チェックアウト,★★★
+170,トイレ・外来,May I use the restroom?,"I'm sorry, the restroom is for hotel guests only.",申し訳ございません。お手洗いはホテルのご宿泊者様専用です。,トイレ・外来,★★★★★
+171,トイレ・外来,Can I use your bathroom?,"I'm sorry, it's for registered guests only.",申し訳ございません。ご宿泊者様専用です。,トイレ・外来,★★★★★
+172,トイレ・外来,Is there a restroom here?,"I'm sorry, our restroom is only for hotel guests.",申し訳ございません。当ホテルのお手洗いはご宿泊者様専用です。,トイレ・外来,★★★★
+173,予約確認,I have a reservation.,"May I have your name, please?",お名前をお願いいたします。,予約確認,★★★★★
+174,予約確認,It’s under Tanaka.,Let me confirm your reservation.,ご予約を確認いたします。,予約確認,★★★★★
+175,予約確認,Can you check my reservation?,Let me confirm your reservation.,ご予約を確認いたします。,予約確認,★★★★★

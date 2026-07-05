@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Hotel English Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="eyebrow">Personal Trainer</div>
+    <h1>Hotel English Practice</h1>
+    <div class="sub" id="countInfo">読み込み中…</div>
+    <button class="settings-toggle" id="settingsToggle">⚙ 設定</button>
+  </header>
+
+  <div class="settings-panel" id="settingsPanel">
+    <div class="settings-group">
+      <div class="settings-label">音声の速さ</div>
+      <div class="settings-buttons" id="speedButtons">
+        <button data-rate="0.7">0.7倍</button>
+        <button data-rate="0.8">0.8倍</button>
+        <button data-rate="1.0">1.0倍</button>
+        <button data-rate="1.2">1.2倍</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">出題する優先度</div>
+      <div class="settings-buttons" id="priorityButtons">
+        <button data-priority="all">すべて</button>
+        <button data-priority="top2">★4以上</button>
+        <button data-priority="top1">★5のみ</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">タグで絞り込み</div>
+      <select id="tagFilterSelect"><option value="all">すべてのタグ</option></select>
+    </div>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button data-mode="conversation" class="active">① 会話モード</button>
+    <button data-mode="shadowing">② シャドーイング</button>
+    <button data-mode="random">③ ランダム</button>
+  </nav>
+
+  <div id="status"><span class="dot"></span>データを読み込み中…</div>
+  <div id="errorBox" style="display:none;"></div>
+
+  <main id="content" style="display:none;">
+    <section id="conversation-mode" class="stage"></section>
+    <section id="shadowing-mode" class="stage" hidden></section>
+    <section id="random-mode" class="stage" hidden></section>
+  </main>
+
+  <footer>
+    <span id="mistakeInfo"></span> ・ <button id="refreshBtn">最新の内容に更新</button>
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script src="settings.js"></script>
+<script src="conversation.js"></script>
+<script src="shadowing.js"></script>
+<script src="random-mode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
